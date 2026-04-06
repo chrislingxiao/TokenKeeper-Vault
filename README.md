@@ -5,9 +5,14 @@ Chrome Extension for secure token management with end-to-end encryption.
 ## Features
 
 - 🔐 **End-to-End Encryption** - Tokens are encrypted locally before storage
-- 📋 **Smart Token Detection** - Auto-detect tokens from clipboard, MD, TXT
 - 📱 **Import/Export** - Backup and restore your tokens
 - 🔒 **Auto-Lock** - Automatic lock after inactivity
+
+### 🚧 Planned Features (Phase 2)
+
+- 📋 **Smart Token Detection** - Auto-detect tokens from clipboard, MD, TXT files
+- 🖼️ **OCR Support** - Extract tokens from screenshots using Tesseract.js
+- 🌐 **Auto-Fill** - Content script detects API key input fields on websites
 
 ## Development
 
