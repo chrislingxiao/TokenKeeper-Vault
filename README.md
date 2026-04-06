@@ -7,12 +7,8 @@ Chrome Extension for secure token management with end-to-end encryption.
 - 🔐 **End-to-End Encryption** - Tokens are encrypted locally before storage
 - 📱 **Import/Export** - Backup and restore your tokens
 - 🔒 **Auto-Lock** - Automatic lock after inactivity
-
-### 🚧 Planned Features (Phase 2)
-
 - 📋 **Smart Token Detection** - Auto-detect tokens from clipboard, MD, TXT files
-- 🖼️ **OCR Support** - Extract tokens from screenshots using Tesseract.js
-- 🌐 **Auto-Fill** - Content script detects API key input fields on websites
+
 
 ## Development
 
@@ -65,7 +61,6 @@ This extension is a Chrome Extension port of the TokenKeeper desktop app:
 - **Storage**: Uses `chrome.storage.local` instead of localStorage
 - **Encryption**: Uses Web Crypto API instead of Electron's safeStorage
 - **File Access**: Limited to user-selected files (browser security)
-- **OCR**: Tesseract.js runs in popup/offscreen document
 
 ## License
 
