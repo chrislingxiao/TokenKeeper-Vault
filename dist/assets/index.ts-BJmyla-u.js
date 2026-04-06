@@ -1,1 +1,0 @@
-(function(){function e(){try{return!!chrome.runtime?.id}catch{return!1}}function t(){return e()?!0:(console.log(`[TokenKeeper] Extension context invalid, script orphaned`),!1)}chrome.runtime.onMessage.addListener((e,n,r)=>t()?(e.type===`PING`&&r({pong:!0}),!1):(r({error:`Context invalid`}),!1));})()
